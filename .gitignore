@@ -1,0 +1,7 @@
+﻿################################################################################
+# Este archivo .gitignore ha sido creado automáticamente por Microsoft(R) Visual Studio.
+################################################################################
+
+/.vs/CatalogoAPI
+/CatalogoAPI/bin/Debug/net8.0
+/CatalogoAPI/obj
